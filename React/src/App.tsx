@@ -1,5 +1,5 @@
 import React from 'react';
-import 'devextreme/dist/css/dx.fluent.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import './App.css';
 import { TileView } from 'devextreme-react/tile-view';
 import { tiles } from './data';
