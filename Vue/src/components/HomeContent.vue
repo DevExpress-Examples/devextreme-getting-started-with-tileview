@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import 'devextreme/dist/css/dx.fluent.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import { DxTileView } from 'devextreme-vue/tile-view';
 import { tiles } from '@/data';
 
